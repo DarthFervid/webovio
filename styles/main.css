@@ -479,3 +479,14 @@ body {
     background-color: var(--color-light-grey);
 }
 
+[data-theme="dark"] .back-to-top {
+    background-color: #292929;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 35px 35px;
+    background-image: url(../img/top-white.png);
+}
+
+[data-theme="dark"] .back-to-top:hover {
+    background-color: var(--color-footer-line);
+}
