@@ -6,3 +6,20 @@ themeButton.addEventListener('click', function () {
 
     document.documentElement.dataset.theme = newTheme;
 });
+
+const backToTop = document.querySelector(".back-to-top")
+
+window.addEventListener('scroll', function() {
+    if (window.scrollY > 300) {
+        backToTop.classList.add('visible')
+    } else {
+        backToTop.classList.remove('visible')
+    }
+})
+
+backToTop.addEventListener('click', function() {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    })
+})

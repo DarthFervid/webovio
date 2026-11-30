@@ -76,9 +76,17 @@ body {
     cursor: pointer;
 }
 
+.header__menu-theme:hover {
+    background-color: var(--color-light-grey);
+}
+
 [data-theme="dark"] .header__menu-theme {
     background-image: url(../img/contrast.png);
     background-color: #292929;;
+}
+
+[data-theme="dark"] .header__menu-theme:hover {
+    background-color: var(--color-dark-green);
 }
 
 .header__menu-button span {
@@ -441,3 +449,33 @@ body {
     background-color: var(--color-dark-green);
     color: var(--color-white);
 }
+
+.back-to-top {
+    position: fixed;
+    right: 30px;
+    bottom: 30px;
+
+    width: 45px;
+    height: 45px;
+
+    border-radius: 50%;
+    border: none;
+
+    background-image: url(../img/top.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 25px 25px;
+
+    cursor: pointer;
+    visibility: hidden;
+}
+
+.back-to-top.visible {
+    opacity: 1;
+    visibility: visible;
+}
+
+.back-to-top:hover {
+    background-color: var(--color-light-grey);
+}
+
