@@ -76,9 +76,17 @@ body {
     cursor: pointer;
 }
 
+.header__menu-theme:hover {
+    background-color: var(--color-light-grey);
+}
+
 [data-theme="dark"] .header__menu-theme {
     background-image: url(../img/contrast.png);
     background-color: #292929;;
+}
+
+[data-theme="dark"] .header__menu-theme:hover {
+    background-color: var(--color-dark-green);
 }
 
 .header__menu-button span {
