@@ -1,0 +1,443 @@
+:root{
+    --color-background: #f5f6f7;
+    --color-white: #ffffff;
+    --color-yellow: #ffd723;
+    --color-light-grey: #d4d6d4;
+    --color-dark-green: #4D533C;
+    --color-block-text: #213842;
+    --color-footer-line: #5d6544;
+    --color-footer-text: #b6c197;
+    --color-white-grey: #fafafa;
+
+    --font-main: "Poppins", sans-serif;
+
+    --color-input-background: #ffffff;
+    --color-input-text: #333333;
+    --color-input-border: #d4d6d4;
+}
+
+/* Темная тема */
+[data-theme="dark"] {
+    --color-background: #1e1e1e;
+    --color-white: #d4d4d4;
+    --color-yellow: #ffd723;
+    --color-light-grey: #d4d4d4;
+    --color-dark-green: #4D533C;
+    --color-block-text: #4c8198;
+    --color-footer-line: #555d40;
+    --color-footer-text: #b6c197;
+    --color-white-grey: #292929;
+
+    --color-input-background: #383838;
+    --color-input-text: #ffffff;
+    --color-input-border: #555555;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: var(--color-background);
+    color: var(--color-dark-green);
+}
+
+.header__menu-button {
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+}
+
+[data-theme="dark"] .header__menu-button {
+    background-color: #292929;
+}
+
+.header__menu-theme {
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    margin-left: auto;
+    margin-right: 10px;
+    border: none;
+    border-radius: 50%;
+    background-image: url("../img/moon.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 20px 20px;
+    cursor: pointer;
+}
+
+[data-theme="dark"] .header__menu-theme {
+    background-image: url(../img/contrast.png);
+    background-color: #292929;;
+}
+
+.header__menu-button span {
+    width: 20px;
+    height: 2px;
+    background-color: #000000;
+}
+
+[data-theme="dark"] .header__menu-button span {
+    background-color: var(--color-white);
+}
+
+.container {
+    width: 100%;
+    max-width: 1110px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header {
+    padding-top: 27px;
+}
+
+.hero {
+    min-height: 830px;
+
+    background-image: url("../img/background.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+}
+
+.hero__content {
+    width: 616px;
+    padding-top: 120px;
+}
+
+.hero__text {
+    color: var(--color-white);
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: 0;
+    margin: 0;
+
+}
+
+.hero__title {
+    color: var(--color-white);
+    font-family: "Poppins", sans-serif;
+    font-size: 60px;
+    font-weight: 700;
+    line-height: normal;
+    letter-spacing: 0;
+    margin: 0;
+}
+
+.hero__description {
+    color: var(--color-white);
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: 0;
+    margin: 0;
+}
+
+.hero__link {
+    color: var(--color-light-grey);
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+}
+
+.hero__link:hover{
+    color: var(--color-yellow);
+}
+
+.main-title {
+    color: #4D533C;
+    font-family: "Poppins", sans-serif;
+    font-size: 36px;
+    font-weight: 700;
+    line-height: normal;
+    letter-spacing: 0;
+    margin: 0;
+}
+
+.middle-level__content {
+    width: 1110px;
+    padding-top: 150px;
+    padding-bottom: 154px;
+}
+
+.block__title {
+    color: var(--color-dark-green);
+    font-family: "Poppins", sans-serif;
+    font-size: 24px;
+    font-weight: 500;
+    line-height: normal;
+    letter-spacing: 0;
+    margin: 0 0 20px 0;
+
+}
+
+.block__text {
+    color: var(--color-block-text);
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: 0;
+    margin: 0 0 30px 0;
+
+}
+
+.block__link {
+    color: var(--color-light-grey);
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+}
+
+.block__link:hover {
+    color: var(--color-yellow);
+}
+
+.blocks {
+    width: 1110px;
+    padding-top: 30px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.block {
+    width: 255px;
+    display: flex;
+    flex-direction: column;
+}
+
+.block a {
+    margin-top: auto;
+}
+
+.footer {
+    min-height: 830px;
+    background-image: url("../img/footer-bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding-bottom: 130px;
+}
+
+.cta__title {
+    color: var(--color-dark-green);
+    font-family: "Poppins", sans-serif;
+    font-size: 60px;
+    font-weight: 600;
+    line-height: normal;
+    letter-spacing: 0;
+}
+
+.cta__link {
+    color: var(--color-light-grey);
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+
+}
+
+.cta__link:hover {
+    color: var(--color-yellow);
+}
+
+.cta {
+    width: 1275px;
+    min-height: 362px;
+    background-color: var(--color-white-grey);
+}
+
+
+
+.footer__contact-label {
+    color: var(--color-footer-text);
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: 0;
+}
+
+.footer__contact-value {
+    color: var(--color-white);
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: normal;
+    letter-spacing: 0;
+}
+
+.footer__contact {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.footer__contacts {
+    width: 452px;
+    height: 88px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-line {
+    width: 1110px;
+    height: 1px;
+    background-color: var(--color-footer-line);
+    margin-top: 52px;
+}
+
+.footer__columns {
+    width: 1111px;
+    height: 320px;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 60px;
+}
+
+.footer__column-title {
+    color: var(--color-white);
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: normal;
+    letter-spacing: 0;
+}
+
+.footer__link {
+    color: var(--color-footer-text);
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: 0;
+}
+
+.footer__divider {
+    width: 1px;
+    height: 210px;
+    background-color: var(--color-footer-line);
+}
+
+.footer__email {
+    color: var(--color-white);
+    font-family: "Poppins", sans-serif;
+    font-size: 24px;
+    font-weight: 600;
+    line-height: normal;
+    letter-spacing: 0;
+}
+
+.footer-line1 {
+    width: 1110px;
+    height: 1px;
+    background-color: #5d6544; 
+    margin-top: 60px;
+}
+
+.footer__copyright {
+    color: #b5c096;
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: 0;
+}
+
+.footer__bottom {
+    margin-top: 25px;
+
+}
+
+.footer__social {
+    width: 171px;
+    height: 34px;
+}
+
+.footer {
+    padding-bottom: 30px;
+}
+
+.contact-form-section {
+    padding: 80px 0;
+}
+
+.contact-form {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 40px;
+    background-color: var(--color-white-grey);
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-form__title {
+    margin: 0 0 30px;
+    color: #4D533C;
+    font-family: "Poppins", sans-serif;
+    font-size: 36px;
+    font-weight: 600;
+}
+
+.contact-form__label {
+    margin-bottom: 8px;
+    color: #4D533C;
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.contact-form__input,
+.contact-form__textarea {
+    width: 100%;
+    margin-bottom: 20px;
+    padding: 12px 15px;
+    border: 1px solid var(--color-input-border);
+    outline: none;
+    color: var(--color-input-text);
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    background-color: var(--color-input-background);
+}
+
+.contact-form__input::placeholder,
+.contact-form__textarea::placeholder {
+    color: #999999;
+}
+
+.contact-form__textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.contact-form__button {
+    width: fit-content;
+    padding: 14px 28px;
+    border: none;
+    border-radius: 30px;
+    background-color: var(--color-yellow);
+    color: var(--color-dark-green);
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.contact-form__button:hover {
+    background-color: var(--color-dark-green);
+    color: var(--color-white);
+}
