@@ -490,3 +490,52 @@ body {
 [data-theme="dark"] .back-to-top:hover {
     background-color: var(--color-footer-line);
 }
+
+#add_element {
+    width: fit-content;
+    padding: 14px 28px;
+    border: none;
+    border-radius: 30px;
+    background-color: #ffbc04;
+    color: var(--color-dark-green);
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    align-self: flex-start;
+    margin-top: 30px;
+    margin-right: 40px;
+    margin-bottom: 30px;
+}
+
+#add_element:hover {
+    background-color: #ffcc40;
+}
+
+.contact-form__field-group {
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+}
+
+.contact-form__delete {
+    width: fit-content;
+    padding: 10px 15px;
+    margin-bottom: 20px;
+
+    border: none;
+    border-radius: 30px;
+
+    background-color: #e74c3c;
+    color: var(--color-white);
+
+    font-family: var(--font-main);
+    font-size: 12px;
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+.contact-form__delete:hover {
+    background-color: #c0392b;
+}
