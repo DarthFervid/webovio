@@ -24,7 +24,8 @@ createButton.addEventListener('click', function () {
 
     const input = document.createElement('input');
     input.type = 'text';
-    input.name = `additional_field_${fieldCount}`;
+    // input.name = `additional_field_${fieldCount}`;
+    input.name = 'additional_fields[]';
     input.id = `additional-field-${fieldCount}`;
     input.placeholder = 'Enter a value';
     input.classList.add('contact-form__input');
